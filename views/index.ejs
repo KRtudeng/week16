@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="et">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mari Maasikas - CV</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://kit.fontawesome.com/7e766e3737.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+  <div class="cv-container">
+    <div class="cv-main">
+      <div class="cv-left">
+        <h1><%= cv.name %> <%= cv.surname %></h1>
+        <div class="job-title"><%= cv.jobTitle %></div>
+        <div class="age">Age: <%= cv.age %></div>
+
+
+        <div class="line"></div>
+        <div class="contact-info">
+          <h2>Contact Info</h2>
+          <ul>
+            <li><i class="fa-solid fa-phone"></i> <%= cv.contact.phone %></li>
+            <li><i class="fa-solid fa-envelope"></i> <%= cv.email %></li>
+            <li><i class="fa-solid fa-house"></i> <%= cv.contact.location %></li>
+            <li><i class="fa-brands fa-linkedin"></i> <%= cv.contact.linkedin %></li>
+          </ul>
+        </div>
+
+        <div class="line"></div>
+        <div class="education">
+          <h2>Education</h2>
+           <% cv.education.forEach(function(edu) { %>
+            <p><strong><%= edu.school %></strong><br>
+            <%= edu.degree %>, <%= edu.years %></p>
+          <% }); %>
+        </div>
+    
+      </div>
+
+    
+      <div class="cv-right">
+        <img src="images/1.jpg" alt="Mari Maasikas">
+      </div>
+    </div>
+
+    <div class="cv-section">
+      <h2>Work Experience</h2>
+      <% cv.workExperience.forEach(function(job) { %>
+        <p><strong><%= job.company %></strong> – <%= job.position %><br><%= job.years %></p>
+        <ul>
+          <% job.tasks.forEach(function(task) { %>
+            <li><%= task %></li>
+          <% }); %>
+        </ul>
+      <% }); %>
+    </div>
+
+    <div class="cv-section">
+      <h2>Skills / Qualifications</h2>
+      <p><strong>Technical Skills:</strong> <%= cv.skills.technical.join(', ') %></p>
+      <p><strong>Languages:</strong> <%= cv.skills.languages.join(', ') %></p>
+      <p><strong>Certifications:</strong> <%= cv.skills.certifications.join(', ') %></p>
+    </div>
+  </div>
+
+<script src="app.js"></script>

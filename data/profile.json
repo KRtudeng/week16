@@ -1,0 +1,52 @@
+{
+  "name": "Mari",
+  "surname": "Maasikas",
+  "age": 27,
+  "jobTitle": "IT Specialist",
+  "email": "mari.maasikas@gmail.com",
+  "profileImage": "images/profile.jpg",
+  "contact": {
+    "phone": "5837282727",
+    "location": "Tallinn, Estonia",
+    "linkedin": "https://www.linkedin.com/in/marimaasikas"
+  },
+  "education": [
+    {
+      "school": "TTK University of Applied Sciences",
+      "degree": "Bachelor in Accounting",
+      "years": "2020–2023"
+    },
+    {
+      "school": "Tallinn University",
+      "degree": "Bachelor in Law",
+      "years": "2011–2014"
+    }
+  ],
+  "workExperience": [
+    {
+      "company": "Nordic Finance Solutions OÜ",
+      "position": "Accountant",
+      "years": "2020–2025",
+      "tasks": [
+        "Managed daily bookkeeping, accounts payable and receivable.",
+        "Prepared monthly financial reports and assisted in annual audits.",
+        "Implemented a digital invoicing system to improve efficiency.",
+        "Coordinated with external auditors and ensured compliance with Estonian tax regulations."
+      ]
+    },
+    {
+      "company": "LexTech Advisory OÜ",
+      "position": "Legal Informatics Assistant",
+      "years": "2018–2020",
+      "tasks": [
+        "Assisted in implementing GDPR-compliant data handling practices.",
+        "Provided IT support for digital archiving and e-signature solutions."
+      ]
+    }
+  ],
+  "skills": {
+    "technical": ["Microsoft Intune","SharePoint","Power BI","Microsoft 365","Autopilot"],
+    "languages": ["Estonian","English"],
+    "certifications": ["ITIL Foundation (2022)","Microsoft Certified: Security, Compliance and Identity Fundamentals (2023)"]
+  }
+}
